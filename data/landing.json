@@ -1,0 +1,210 @@
+{
+  "source": "https://lp-new-scandia-brbs.vercel.app/",
+  "project": "Sapphire Scandia Brebes",
+  "nav": {
+    "brand": "Sapphire Scandia Brebes",
+    "links": [
+      { "label": "Beranda", "href": "/" },
+      { "label": "Tentang Kami", "href": "#tentang-kami" },
+      { "label": "Tipe Rumah", "href": "#tipe-rumah" },
+      { "label": "Fasilitas", "href": "#fasilitas" },
+      { "label": "Promo", "href": "#cta" }
+    ]
+  },
+  "sections": {
+    "hero": {
+      "id": "hero",
+      "title": "Hidup Praktis di Jantung Brebes",
+      "subtitle": "Dekat pusat aktivitas, sekolah, dan area komersial.",
+      "ctas": [
+        { "label": "Selengkapnya", "href": "#tentang-kami", "variant": "primary" },
+        { "label": "Lihat Gallery", "href": "#gallery", "variant": "secondary" }
+      ],
+      "badge": { "value": "1000+", "label": "Keluarga Sapphire" },
+      "rating": { "stars": 5, "score": "4.9/5" }
+    },
+    "tentang-kami": {
+      "id": "tentang-kami",
+      "eyebrow": "Sapphire Scandia Brebes",
+      "body": "Berada di Jl. Taman Siswa, Brebes, Kec. Brebes, Kab. Brebes, Sapphire Scandia Brebes menghadirkan perumahan Brebes dengan konsep modern dan fungsional, memaksimalkan ruang dengan desain mezzanine yang multifungsi.",
+      "cta": { "label": "Baca Selengkapnya", "href": "#tipe-rumah" },
+      "stats": [
+        { "value": "3", "label": "Lokasi Terbaik di Jawa Bagian Utara" },
+        { "value": "10000+", "label": "Keluarga Sapphire" },
+        { "value": "3", "label": "Proyek Unggulan" },
+        { "value": "19", "label": "Tahun Pengalaman" }
+      ]
+    },
+    "tipe-rumah": {
+      "id": "tipe-rumah",
+      "title": "Siteplan & Tipe Rumah",
+      "subtitle": "Temukan rumah impian Anda di Sapphire Scandia Brebes dengan berbagai tipe yang dirancang khusus untuk memenuhi kebutuhan dan gaya hidup Anda.",
+      "tabs": ["Tipe Rumah", "Siteplan", "Spesifikasi", "Lokasi"],
+      "types": [
+        {
+          "name": "Type Sierra Mezzanine",
+          "bedrooms": "2 Kamar",
+          "bathrooms": "1 Kamar Mandi",
+          "area": "72 m²",
+          "cta": { "label": "Lihat Detail", "href": "#" }
+        },
+        {
+          "name": "Type Sienna (type 50)",
+          "bedrooms": "3 Kamar",
+          "bathrooms": "1 Kamar Mandi",
+          "area": "50 m²",
+          "cta": { "label": "Lihat Detail", "href": "#" }
+        },
+        {
+          "name": "Type Sienna (type 47)",
+          "bedrooms": "2 Kamar",
+          "bathrooms": "1 Kamar Mandi",
+          "area": "47 m²",
+          "cta": { "label": "Lihat Detail", "href": "#" }
+        }
+      ]
+    },
+    "aksesibilitas": {
+      "id": "aksesibilitas",
+      "eyebrow": "Akses Mudah",
+      "title": "Terhubung dengan Segala Kebutuhan",
+      "groups": [
+        {
+          "name": "Fasilitas Umum",
+          "items": [
+            "1 menit ke Kantor PDAM Brebes",
+            "2 menit ke Stadion Karang Birahi",
+            "3 menit ke Kantor Imigrasi Brebes",
+            "3 menit ke Stasiun Brebes",
+            "3 menit ke BPKAD Brebes",
+            "5 menit ke Polres Brebes",
+            "15 menit ke Pintu Tol Brexit"
+          ]
+        },
+        {
+          "name": "Fasilitas Pendidikan",
+          "items": [
+            "1 menit ke SMK PGRI Brebes",
+            "2 menit ke SMPN 2 Brebes",
+            "2 menit ke SMAN 1 Brebes"
+          ]
+        },
+        {
+          "name": "Fasilitas Kesehatan",
+          "items": [
+            "4 menit ke RSUD Brebes",
+            "6 menit ke Rumah Sakit Dedy Jaya"
+          ]
+        },
+        {
+          "name": "Fasilitas Perbelanjaan",
+          "items": [
+            "4 menit Yogya Mall Brebes",
+            "6 menit ke Pasar Batang"
+          ]
+        }
+      ]
+    },
+    "fasilitas": {
+      "id": "fasilitas",
+      "eyebrow": "Maximize Your Space, Maximize Your Life",
+      "title": "Fungsional, Lega, Pas untuk Gaya Hidup Modern",
+      "features": [
+        {
+          "title": "Sistem Keamanan 24/7",
+          "body": "Nikmati keamanan tinggi dengan one gate system, petugas sekuriti, CCTV, dan patroli 24 jam yang siap menjaga lingkungan hunian serta memberikan rasa aman dan tenang bagi Anda dan keluarga."
+        },
+        {
+          "title": "Privasi Penghuni Terjaga",
+          "body": "Rasakan ketenangan rumah yang jauh dari kebisingan, sehingga privasi Anda dan keluarga tetap terjaga."
+        },
+        {
+          "title": "Akses Jalan Lebar",
+          "body": "Jalan utama perumahan 8 meter, jalan lingkungan 6 meter. Dapatkan kemudahan mobilitas berkat akses yang luas dan bebas dari kemacetan. Anda bisa berkendara dengan lebih nyaman."
+        },
+        {
+          "title": "Taman dan Ruang Terbuka Hijau",
+          "body": "Rasakan kesejukan udara dan ketenangan hunian sembari menikmati pemandangan hijau yang memanjakan mata."
+        }
+      ]
+    },
+    "konsep": {
+      "id": "konsep",
+      "title": "Konsep Desain Sapphire Scandia",
+      "subtitle": "Rumah yang dirancang dengan konsep responsif iklim tropis, memadukan estetika modern dengan kenyamanan maksimal",
+      "items": [
+        "Konsep Kesehatan Bangunan",
+        "Sistem Sanitasi Air",
+        "Sistem drainase",
+        "Konsep Air Kotor Cair",
+        "Sistem Pelindung Matahari",
+        "Konsep Air Kotor Padat",
+        "Konsep Air Kotor",
+        "Exterior Fasad",
+        "Interior Fasad"
+      ]
+    },
+    "gallery": {
+      "id": "gallery",
+      "title": "Gallery Sapphire Scandia Brebes",
+      "subtitle": "Temukan keindahan dan kenyamanan rumah impian Anda di Sapphire Scandia Brebes. Setiap sudut dirancang dengan perhatian terhadap detail, menciptakan ruang yang sempurna untuk hidup dan bersantai.",
+      "image_count": 4
+    },
+    "youtube": {
+      "id": "youtube",
+      "title": "Subscribe Channel Sapphire",
+      "body": "Ikuti channel YouTube kami untuk mendapatkan update terbaru tentang Sapphire Scandia Brebes, tour virtual, tips properti, dan konten menarik lainnya.",
+      "cta": { "label": "Ke Channel YouTube", "href": "#" }
+    },
+    "testimonials": {
+      "id": "testimonials",
+      "title": "Apa Kata Mereka",
+      "items": [
+        {
+          "quote": "Rumah Mezzanine paling modern di Brebes, model cluster 1 baris hanya ada 26 unit, keamanan 24 jam dan akses masuknya card access.",
+          "author": "Zaky R.",
+          "location": "Brebes, Indonesia"
+        }
+      ]
+    },
+    "faq": {
+      "id": "faq",
+      "title": "Pertanyaan Umum Sapphire Scandia Brebes",
+      "subtitle": "Temukan semua informasi yang Anda butuhkan di bagian FAQ kami.",
+      "items": [
+        {
+          "question": "Dimana lokasi proyeknya?",
+          "answer": "Jalan Taman Siswa, Kel. Brebes, Kec. Brebes, Kab. Brebes. Lokasinya dekat dengan fasilitas umum. Hanya berjarak 4 menit dari RS Dedy Jaya, 1 menit SMK PGRI Brebes, 5 menit Yogya Mall Brebes, 2 menit dari Stadion Karangbirahi, dan 5 menit dari Stasiun Brebes."
+        },
+        { "question": "Apa saja fasilitas umum yang disediakan di dalam Sapphire Scandia Brebes?", "answer": "" },
+        { "question": "Apakah rumah di Sapphire Scandia Brebes sudah memiliki sertifikat hak milik (SHM)?", "answer": "" },
+        { "question": "Apakah sertifikat ini aman dari masalah hukum di kemudian hari?", "answer": "" },
+        { "question": "Kapan saya akan menerima sertifikat rumah setelah pembelian?", "answer": "" },
+        { "question": "Apakah rumah di Sapphire Scandia Brebes sudah memiliki PBG?", "answer": "" },
+        { "question": "Bagaimana saya bisa memastikan legalitas semua dokumen yang diberikan?", "answer": "" },
+        { "question": "Siapa yang akan mengurus balik nama sertifikat dan bagaimana dengan pajaknya?", "answer": "" },
+        { "question": "Mekanisme pembeliannya bagaimana, ya?", "answer": "" },
+        { "question": "Tersedia KPR Bank apa saja?", "answer": "" },
+        { "question": "Apakah ada pilihan untuk membayar tanpa KPR?", "answer": "" },
+        { "question": "Berapa uang muka dan cicilan per bulan yang harus dibayarkan?", "answer": "" }
+      ]
+    },
+    "cta": {
+      "id": "cta",
+      "title": "Tinggal Lebih Tenang, Hidup Lebih Berkualitas",
+      "body": "Waktunya pindah ke hunian yang nyaman, aman, dan sesuai gaya Anda. Cek unitnya sekarang juga!",
+      "buttons": [
+        { "label": "Hubungi Kami", "variant": "primary", "href": "#" },
+        { "label": "Dapatkan Promo", "variant": "secondary", "href": "#" }
+      ]
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Sapphire Scandia Brebes by Sapphire Grup.",
+    "socials": [
+      { "label": "Instagram", "href": "#" },
+      { "label": "Facebook", "href": "#" },
+      { "label": "YouTube", "href": "#" }
+    ]
+  }
+}

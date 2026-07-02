@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* Brand colors — Crimson Red premium property */
+  --color-brand-primary: #B91C1C;
+  --color-brand-primary-light: #DC2626;
+  --color-brand-primary-dim: #FECACA;
+  --color-brand-secondary: #B45309;
+  --color-brand-secondary-light: #FDE68A;
+  --color-brand-surface: #FFFAF8;
+  --color-brand-surface-card: #ffffff;
+  --color-brand-outline: #E8D5D5;
+  --color-brand-muted: #9CA3AF;
+  --color-brand-on-surface: #111827;
+  --color-brand-on-muted: #4B5563;
+
+  /* shadcn tokens mapped to brand */
+  --color-background: #FFFAF8;
+  --color-foreground: #111827;
+  --color-card: #ffffff;
+  --color-card-foreground: #111827;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #111827;
+  --color-primary: #B91C1C;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #F7F0EF;
+  --color-secondary-foreground: #111827;
+  --color-muted: #F7F0EF;
+  --color-muted-foreground: #6B7280;
+  --color-accent: #F7F0EF;
+  --color-accent-foreground: #111827;
+  --color-destructive: #991B1B;
+  --color-border: #E8D5D5;
+  --color-input: #E8D5D5;
+  --color-ring: #B91C1C;
+  --radius: 0.75rem;
+
+  /* Typography */
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Animation */
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-fade-up: fadeUp 0.7s ease-out forwards;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Tinggi peta lokasi: mobile lebih tinggi, desktop sejajar grid card kiri */
+.map-box {
+  --map-h: 420px;
+}
+@media (min-width: 768px) {
+  .map-box {
+    --map-h: 332px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "source_url": "https://www.sapphireserenityadiwerna.com/",
+    "scraped_at": "2026-07-02",
+    "project_name": "Sapphire Serenity Adiwerna",
+    "developer": "Sapphire Grup",
+    "copyright": "© 2026 Sapphire Serenity Adiwerna by Sapphire Grup.",
+    "tagline": "Selaras. Seimbang. Serenity.",
+    "rating": { "score": "4.9/5", "label": "1000+ Keluarga Sapphire" }
+  },
+
+  "nav": ["Beranda", "Tentang Kami", "Tipe Rumah", "Fasilitas", "Promo"],
+
+  "hero": {
+    "slides": [
+      { "title": "Selaras. Seimbang. Serenity", "image": "https://www.sapphireserenityadiwerna.com/hero/hero1.avif" },
+      { "title": "Kehidupan Nyaman di Jantung Adiwerna", "image": "https://www.sapphireserenityadiwerna.com/hero/hero2.avif" },
+      { "title": "Compact Living, Elegan & Berkelas", "image": "https://www.sapphireserenityadiwerna.com/hero/hero3.avfi" }
+    ],
+    "headline": "Selaras. Seimbang. Serenity",
+    "subheadline": "Rumah yang menghadirkan ketenangan untuk raga dan pikiran.",
+    "ctas": ["Selengkapnya", "Lihat Gallery"]
+  },
+
+  "about": {
+    "heading": "Sapphire Serenity Adiwerna",
+    "body": "Berada di Jl. Raya Singkil Kaliwadas, Kaliwadas, Kec. Adiwerna, Sapphire Serenity Adiwerna menghadirkan perumahan Adiwerna yang modern, estetik, dan fungsional. Dirancang dengan konsep Selaras. Seimbang. Serenity. Hunian ini menyatukan kenyamanan dan tata ruang optimal, sekaligus memudahkan akses ke Tegal, Slawi, tol, sekolah, dan pusat aktivitas kota.",
+    "cta": "Baca Selengkapnya",
+    "stats": [
+      { "value": "9", "label": "Lokasi Terbaik di Jawa Bagian Selatan" },
+      { "value": "10000+", "label": "Keluarga Sapphire" },
+      { "value": "9", "label": "Proyek Unggulan" },
+      { "value": "19", "label": "Tahun Pengalaman" }
+    ]
+  },
+
+  "house_types": {
+    "heading": "Siteplan & Tipe Rumah",
+    "subheading": "Temukan rumah impian Anda di Sapphire Serenity Adiwerna dengan berbagai tipe yang dirancang khusus untuk memenuhi kebutuhan dan gaya hidup Anda.",
+    "tabs": ["Tipe Rumah", "Siteplan", "Spesifikasi", "Lokasi"],
+    "types": [
+      { "name": "Tipe 40", "bedrooms": 2, "bathrooms": 1, "area_m2": 40, "cta": "Lihat Detail", "image": "https://www.sapphireserenityadiwerna.com/gallery/gallery1.avif" },
+      { "name": "Tipe 55", "bedrooms": 2, "bathrooms": 2, "area_m2": 55, "cta": "Lihat Detail", "image": "https://www.sapphireserenityadiwerna.com/gallery/gallery1.avif" },
+      { "name": "Tipe 60", "bedrooms": 3, "bathrooms": 2, "area_m2": 60, "cta": "Lihat Detail", "image": "https://www.sapphireserenityadiwerna.com/gallery/gallery1.avif" },
+      { "name": "Tipe 85", "bedrooms": 3, "bathrooms": 3, "area_m2": 85, "cta": "Lihat Detail", "image": "https://www.sapphireserenityadiwerna.com/gallery/gallery1.avif" },
+      { "name": "Tipe 90", "bedrooms": 3, "bathrooms": 3, "area_m2": 90, "cta": "Lihat Detail", "image": "https://www.sapphireserenityadiwerna.com/gallery/gallery1.avif" }
+    ]
+  },
+
+  "location": {
+    "heading": "Akses Mudah",
+    "subheading": "Terhubung dengan Segala Kebutuhan",
+    "categories": [
+      { "name": "Fasilitas Pendidikan", "items": ["1 menit ke SMPN 4 Adiwerna", "4 menit ke SMKN 1 Adiwerna", "1 menit ke SDN 2 Kaliwadas"] },
+      { "name": "Fasilitas Kesehatan", "items": ["3 menit ke RSI PKU Muhammadiyah Tegal"] },
+      { "name": "Fasilitas Umum", "items": ["8 menit ke Exit Tol Tegal", "10 menit ke Polsek Adiwerna"] },
+      { "name": "Fasilitas Perbelanjaan", "items": ["3 menit ke Lotte Mart Tegal", "8 menit ke Pasar Banjaran"] }
+    ]
+  },
+
+  "advantages": {
+    "heading": "Selaras. Seimbang. Serenity.",
+    "subheading": "Hunian Seimbang untuk Hidup yang Lebih Tenang.",
+    "items": [
+      { "title": "Sistem Keamanan 24/7", "body": "Nikmati keamanan tinggi dengan one gate system, petugas sekuriti, CCTV, dan patroli 24 jam yang siap menjaga lingkungan hunian serta memberikan rasa aman dan tenang bagi Anda dan keluarga." },
+      { "title": "Privasi Penghuni Terjaga", "body": "Rasakan ketenangan rumah yang jauh dari kebisingan, sehingga privasi Anda dan keluarga tetap terjaga." },
+      { "title": "Akses Jalan Lebar", "body": "Jalan utama perumahan 8 meter, jalan lingkungan 6 meter. Dapatkan kemudahan mobilitas berkat akses yang luas dan bebas dari kemacetan. Anda bisa berkendara dengan lebih nyaman." },
+      { "title": "Taman dan Ruang Terbuka Hijau", "body": "Rasakan kesejukan udara dan ketenangan hunian sembari menikmati pemandangan hijau yang memanjakan mata." }
+    ]
+  },
+
+  "design_concept": {
+    "heading": "Konsep Desain Sapphire Serenity",
+    "subheading": "Rumah yang dirancang dengan konsep responsif iklim tropis, memadukan estetika modern dengan kenyamanan maksimal",
+    "items": [
+      { "title": "Konsep Fasad", "image": "https://www.sapphireserenityadiwerna.com/konsep/fasad1.avif" },
+      { "title": "Bentuk Atap", "subtitle": "Konsep Desain Responsif Iklim", "image": "https://www.sapphireserenityadiwerna.com/konsep/iklim3.avif" },
+      { "title": "Orientasi Bangunan", "subtitle": "Konsep Desain Responsif Iklim", "image": "https://www.sapphireserenityadiwerna.com/konsep/iklim2.avif" },
+      { "title": "Sistem Pelindung Matahari", "image": "https://www.sapphireserenityadiwerna.com/konsep/iklim1.avif" },
+      { "title": "Material Bangunan", "image": "https://www.sapphireserenityadiwerna.com/konsep/fasad1.avif" },
+      { "title": "Konsep Pencahayaan Alami", "image": "https://www.sapphireserenityadiwerna.com/konsep/pencahayaan.avif" },
+      { "title": "Konsep Ventilasi Udara", "image": "https://www.sapphireserenityadiwerna.com/konsep/udara.avif" },
+      { "title": "Konsep Ruang Terbuka", "subtitle": "Open Plan", "image": "https://www.sapphireserenityadiwerna.com/konsep/terbuka.avif" }
+    ]
+  },
+
+  "gallery": {
+    "heading": "Gallery Sapphire Serenity Adiwerna",
+    "subheading": "Temukan keindahan dan kenyamanan rumah impian Anda di Sapphire Serenity Adiwerna. Setiap sudut dirancang dengan perhatian terhadap detail, menciptakan ruang yang sempurna untuk hidup dan bersantai.",
+    "images": [
+      "https://www.sapphireserenityadiwerna.com/gallery/gallery1.avif",
+      "https://www.sapphireserenityadiwerna.com/gallery/gallery2.avif",
+      "https://www.sapphireserenityadiwerna.com/gallery/gallery5.avif",
+      "https://www.sapphireserenityadiwerna.com/gallery/gallery6.avif"
+    ]
+  },
+
+  "youtube": {
+    "heading": "Subscribe Channel Sapphire",
+    "body": "Ikuti channel YouTube kami untuk mendapatkan update terbaru tentang Sapphire Serenity Adiwerna, tour virtual, tips properti, dan konten menarik lainnya.",
+    "cta": "Ke Channel YouTube"
+  },
+
+  "testimonials": {
+    "heading": "Apa Kata Mereka",
+    "items": [
+      {
+        "quote": "Lagi cari-cari rumah buat usaha, biar lokasinya gampang dicari. Ehh ketemu sama Sapphire Serenity Adiwerna yang lokasinya strategis banget. Bismillah mantapkan diri buat ambil di sini.",
+        "name": "Sriwijayanti",
+        "location": "Indonesia",
+        "image": "https://www.sapphireserenityadiwerna.com/testimoni/testimoni7.avif"
+      }
+    ]
+  },
+
+  "faq": {
+    "heading": "Pertanyaan Umum Sapphire Serenity Adiwerna",
+    "subheading": "Temukan semua informasi yang Anda butuhkan di bagian FAQ kami.",
+    "note": "Answers are loaded on-click via an accordion; only the last item's answer was present in the DOM at scrape time. The other answers must be filled in from the source data.",
+    "items": [
+      { "question": "Dimana lokasi proyeknya?", "answer": null },
+      { "question": "Apa saja fasilitas umum yang disediakan di dalam Sapphire Serenity Adiwerna?", "answer": null },
+      { "question": "Apakah rumah di Sapphire Serenity Adiwerna sudah memiliki sertifikat hak milik (SHM)?", "answer": null },
+      { "question": "Apakah sertifikat ini aman dari masalah hukum di kemudian hari?", "answer": null },
+      { "question": "Kapan saya akan menerima sertifikat rumah setelah pembelian?", "answer": null },
+      { "question": "Apakah rumah di Sapphire Serenity Adiwerna sudah memiliki PBG?", "answer": null },
+      { "question": "Bagaimana saya bisa memastikan legalitas semua dokumen yang diberikan?", "answer": null },
+      { "question": "Siapa yang akan mengurus balik nama sertifikat dan bagaimana dengan pajaknya?", "answer": null },
+      { "question": "Mekanisme pembeliannya bagaimana, ya?", "answer": null },
+      { "question": "Tersedia KPR Bank apa saja?", "answer": null },
+      { "question": "Apakah ada pilihan untuk membayar tanpa KPR?", "answer": null },
+      { "question": "Berapa uang muka dan cicilan per bulan yang harus dibayarkan?", "answer": "Untuk yang berpenghasilan tetap, uang muka mulai dari 5%. Sedangkan untuk wiraswasta, uang muka mulai dari 10%." }
+    ]
+  },
+
+  "cta_footer": {
+    "heading": "Tinggal Lebih Tenang, Hidup Lebih Berkualitas",
+    "body": "Waktunya pindah ke hunian yang nyaman, aman, dan sesuai gaya Anda. Cek unitnya sekarang juga!",
+    "buttons": ["Whatsapp Kami", "Dapatkan Promo"]
+  },
+
+  "contact": {
+    "whatsapp": "https://wa.me/628112727256?text=Halo,%20saya%20tertarik%20dengan%20properti%20Sapphire%20Serenity%20Adiwerna",
+    "whatsapp_number": "628112727256",
+    "instagram": "https://www.instagram.com/sapphiregriyamodern/",
+    "facebook": "https://www.facebook.com/profile.php?id=61577919040970",
+    "youtube": true
+  },
+
+  "assets": {
+    "logo": "https://www.sapphireserenityadiwerna.com/logo/sgm.avif",
+    "hero": [
+      "https://www.sapphireserenityadiwerna.com/hero/hero1.avif",
+      "https://www.sapphireserenityadiwerna.com/hero/hero2.avif",
+      "https://www.sapphireserenityadiwerna.com/hero/hero3.avfi"
+    ],
+    "gallery": [
+      "https://www.sapphireserenityadiwerna.com/gallery/gallery1.avif",
+      "https://www.sapphireserenityadiwerna.com/gallery/gallery2.avif",
+      "https://www.sapphireserenityadiwerna.com/gallery/gallery5.avif",
+      "https://www.sapphireserenityadiwerna.com/gallery/gallery6.avif"
+    ],
+    "konsep": [
+      "https://www.sapphireserenityadiwerna.com/konsep/fasad1.avif",
+      "https://www.sapphireserenityadiwerna.com/konsep/iklim1.avif",
+      "https://www.sapphireserenityadiwerna.com/konsep/iklim2.avif",
+      "https://www.sapphireserenityadiwerna.com/konsep/iklim3.avif",
+      "https://www.sapphireserenityadiwerna.com/konsep/pencahayaan.avif",
+      "https://www.sapphireserenityadiwerna.com/konsep/udara.avif",
+      "https://www.sapphireserenityadiwerna.com/konsep/terbuka.avif"
+    ],
+    "avatars": [
+      "https://www.sapphireserenityadiwerna.com/avatar/avatar1.avif",
+      "https://www.sapphireserenityadiwerna.com/avatar/avatar2.avif",
+      "https://www.sapphireserenityadiwerna.com/avatar/avatar3.avif",
+      "https://www.sapphireserenityadiwerna.com/avatar/avatar4.avif"
+    ],
+    "testimoni": ["https://www.sapphireserenityadiwerna.com/testimoni/testimoni7.avif"]
+  }
+}
