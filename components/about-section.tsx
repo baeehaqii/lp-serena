@@ -8,7 +8,7 @@ export default function AboutSection() {
   return (
     <section
       id="tentang-kami"
-      className="max-w-[1440px] mx-auto px-5 md:px-20 mb-24 md:mb-32 scroll-mt-24"
+      className="max-w-[1440px] mx-auto px-5 md:px-20 pt-16 md:pt-24 mb-24 md:mb-32 scroll-mt-24"
     >
       <div
         ref={ref as React.RefObject<HTMLDivElement>}
