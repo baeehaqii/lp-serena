@@ -1,14 +1,13 @@
 "use client";
 
+import Image from "next/image";
 import { useInView } from "@/hooks/use-in-view";
 
-// TODO: ganti dengan logo lokal di /public/img saat file tersedia.
-// URL googleusercontent lama sudah diblokir (403), sementara pakai teks nama bank.
 const banks = [
-  { name: "Bank BCA" },
-  { name: "Bank BRI" },
-  { name: "Bank BTN" },
-  { name: "Bank Mandiri" },
+  { name: "Bank BRI", src: "/bank/bri.png" },
+  { name: "Bank BSI", src: "/bank/bsi.png" },
+  { name: "Bank BTN", src: "/bank/btn.png" },
+  { name: "Bank Mandiri", src: "/bank/mandiri.png" },
 ];
 
 export default function BankPartnersSection() {
@@ -46,11 +45,15 @@ export default function BankPartnersSection() {
             {[...banks, ...banks].map((bank, i) => (
               <div
                 key={i}
-                className="flex h-12 md:h-14 w-24 md:w-32 shrink-0 items-center justify-center"
+                className="relative flex h-12 md:h-14 w-24 md:w-32 shrink-0 items-center justify-center"
               >
-                <span className="text-base md:text-lg font-bold text-brand-primary/50 hover:text-brand-primary transition-colors duration-500 whitespace-nowrap">
-                  {bank.name}
-                </span>
+                <Image
+                  src={bank.src}
+                  alt={bank.name}
+                  fill
+                  sizes="128px"
+                  className="object-contain grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
+                />
               </div>
             ))}
           </div>
